@@ -48,6 +48,8 @@
   const fileInputs = [...workspace.querySelectorAll('input[data-file]')];
   const operations = [...workspace.querySelectorAll('[data-operation]')];
   const transferred = new Set();
+  const compactLayout = matchMedia('(max-width: 600px)');
+  let layoutChosen = false;
   let pending = null;
   const selected = () => fileInputs.filter(input => input.checked && !input.disabled);
   const number = new Intl.NumberFormat('en-US');
@@ -66,13 +68,21 @@
   function pressGroup(selector, match) {
     workspace.querySelectorAll(selector).forEach(button => button.setAttribute('aria-pressed',String(match(button))));
   }
-  workspace.querySelectorAll('[data-layout]').forEach(button => {
-    if (button === grid) return;
+  function setLayout(layout) {
+    grid.dataset.layout = layout;
+    switcher.hidden = layout !== 'tabs';
+    pressGroup('button[data-layout]', item => item.dataset.layout === layout);
+  }
+  function defaultLayout() { return compactLayout.matches ? 'tabs' : 'side'; }
+  workspace.querySelectorAll('button[data-layout]').forEach(button => {
     button.addEventListener('click', () => {
-      grid.dataset.layout = button.dataset.layout;
-      switcher.hidden = button.dataset.layout !== 'tabs';
-      pressGroup('button[data-layout]', item => item === button);
+      layoutChosen = true;
+      setLayout(button.dataset.layout);
     });
+  });
+  setLayout(defaultLayout());
+  compactLayout.addEventListener('change', () => {
+    if (!layoutChosen) setLayout(defaultLayout());
   });
   workspace.querySelectorAll('button[data-pane]').forEach(button => button.addEventListener('click', () => {
     grid.dataset.pane = button.dataset.pane;
@@ -143,8 +153,9 @@
   workspace.querySelector('[data-reset]').addEventListener('click', () => {
     closePrompts(); transferred.clear(); destination.replaceChildren();
     fileInputs.forEach((input,i) => { input.disabled=false;input.checked=(i===0); input.closest('label').hidden=false; });
-    grid.dataset.layout='side'; grid.dataset.pane='cloud'; switcher.hidden=true;
-    pressGroup('button[data-layout]',item=>item.dataset.layout==='side');
+    layoutChosen=false;
+    grid.dataset.pane='cloud';
+    setLayout(defaultLayout());
     pressGroup('button[data-pane]',item=>item.dataset.pane==='cloud');
     status.textContent='Demo reset.';refresh();
   });
