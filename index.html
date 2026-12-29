@@ -1,10 +1,251 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="RR Explorer is a native file manager for Resurrected Remix Android devices, with local storage, Google Drive, Dropbox and SFTP."><meta name="theme-color" content="#08080a"><title>RR Explorer — File management for Resurrected Remix</title><link rel="icon" type="image/png" href="rr-explorer-logo.png"><link rel="stylesheet" href="style.css"></head><body>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="RR Explorer is a standalone Android file manager for compatible Resurrected Remix devices. Manage device files, Google Drive, OneDrive, Dropbox, MEGA, SFTP, SMB, FTP and FTPS in one customizable workspace.">
+<meta name="theme-color" content="#08080a">
+<title>RR Explorer — Your files. Your workspace.</title>
+<link rel="icon" type="image/png" href="rr-explorer-logo.png">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="showcase.css">
+<script defer src="showcase.js"></script>
+</head>
+<body class="showcase">
 <a class="skip" href="#main">Skip to content</a>
-<header class="top"><nav class="wrap nav" aria-label="Main navigation"><a class="brand" href="index.html"><img class="brand-mark" src="rr-explorer-logo.png" alt="" width="44" height="44">RR Explorer</a><div class="navlinks"><a href="#features">Features</a><a href="#release">Beta releases</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></div></nav></header>
-<main id="main"><section class="hero"><div class="wrap hero-grid"><div><img class="hero-logo" src="rr-explorer-logo.png" width="96" height="96" alt="RR Explorer red folder with the RR signature mark"><div class="eyebrow">Resurrected Remix · Android</div><h1>RR Explorer</h1><p class="hero-tagline">Your files. Your workspace.</p><p class="hero-copy">An independent Android file manager maintained by <a href="https://github.com/Jrcable1">Jrcable1</a> for compatible Resurrected Remix devices. Browse device storage, connect your cloud accounts and transfer files across your own devices and servers.</p><a class="cta" href="#release">Explore the beta</a><p class="small" style="margin-top:18px">Currently in beta · Compatible RR builds only</p></div><div><div class="mock" role="img" aria-label="Illustration of the Explorer workspace with Google Drive and device storage panels"><div class="mock-title"><span>Explorer workspace</span><span class="mock-dot" aria-hidden="true"></span></div><div class="mock-panel"><div class="provider">Google Drive</div><div class="mock-row"><span class="folder"></span>Documents</div><div class="mock-row"><span class="folder"></span>ROM builds</div></div><div class="mock-panel"><div class="provider">Device storage</div><div class="mock-row"><span class="folder"></span>Download</div><div class="mock-row"><span class="file"></span>release-notes.txt</div></div><p class="small" style="margin:8px 0 0;text-align:center">Browse · Select · Transfer</p></div><p class="mock-caption">Illustrative workspace with sample files</p></div></div></section>
-<section class="section" id="features"><div class="wrap"><h2>Storage, connected.</h2><p class="lead">Access existing files in your own accounts, without moving everything into a new cloud service.</p><div class="cards"><article class="card"><div class="tag">Google Drive</div><h3>Multiple accounts</h3><p>Add accounts independently, browse existing folders, upload, download, and copy or move supported files between accounts or device storage. Google Drive access is used to display your files and carry out file-management operations you request.</p></article><article class="card"><div class="tag">Dropbox</div><h3>Cloud file management</h3><p>Connect your Dropbox account and browse, copy and move supported files using the Explorer workspace.</p></article><article class="card"><div class="tag">SFTP</div><h3>Your own servers</h3><p>Connect to an SSH file server with independently verified host fingerprints and browse or transfer files using saved connection profiles.</p></article></div></div></section>
-<section class="section"><div class="wrap"><h2>Built for your device</h2><div class="feature-list"><article class="feature"><h3>Adaptive file browser</h3><p>Switch between single-pane and dual-pane workflows. Browse local storage and Android document providers; organize items by name, size and other supported attributes.</p></article><article class="feature"><h3>Transfer Center</h3><p>Review transfer progress, cancel operations and inspect recent results. Transfers are designed to avoid silently overwriting existing cloud files.</p></article><article class="feature"><h3>System accent colors</h3><p>Follow the device's RR Remixer accent on supported versions, with an AMOLED-friendly dark appearance.</p></article><article class="feature"><h3>Optional root access</h3><p>Root access is separate and requires a compatible superuser provider. Root file changes require additional user approval.</p></article></div></div></section>
-<section class="section" id="release"><div class="wrap"><h2>Beta releases</h2><p class="lead">RR Explorer 1.4.7 beta 1 introduces multiple Google Drive accounts, mixed alphabetical sorting and system accent improvements. SFTP and cloud transfer functionality remain in active device testing.</p><div class="callout"><h3>Before installing</h3><p>This is a standalone RR-compatible Android beta, not a system update. Public APK downloads are not offered on this site yet. Use approved test builds from the maintainer, keep backups, and test transfers with disposable files.</p></div></div></section>
-<section class="section"><div class="wrap"><h2>Privacy by design</h2><p class="lead">RR Explorer uses your connected providers to perform the file operations you request. Google account authorization is handled by Google's Android services. The developer does not operate a cloud file relay.</p><a href="privacy.html">Read how RR Explorer handles your data →</a></div></section></main>
-<footer class="footer"><div class="wrap footer-inner"><span class="small">RR Explorer · Independent Android file manager</span><div class="footer-links"><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms of use</a><a href="https://github.com/Jrcable1/jrcable1.github.io/issues">Support</a></div></div></footer></body></html>
+<header class="top">
+  <nav class="wrap nav" aria-label="Main navigation">
+    <a class="brand" href="index.html"><img class="brand-mark" src="rr-explorer-logo.png" alt="" width="44" height="44">RR Explorer</a>
+    <div class="navlinks"><a href="#tour">App tour</a><a href="#storage">Storage</a><a href="#features">Features</a><a href="#release">Beta</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></div>
+  </nav>
+</header>
+<main id="main">
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-intro">
+      <div class="release-label"><span class="status-dot"></span> 1.4.8 · Beta 15</div>
+      <img class="hero-logo" src="rr-explorer-logo.png" width="92" height="92" alt="RR Explorer signature red folder logo">
+      <h1>RR Explorer</h1>
+      <p class="hero-tagline">Your files.<br>Your workspace.</p>
+      <p class="hero-copy">A native Android file manager for compatible Resurrected Remix devices. Bring local storage, cloud accounts and your own servers into one adaptive, AMOLED-friendly workspace.</p>
+      <div class="hero-actions"><a class="cta" href="#tour">Explore the app</a><a class="secondary" href="https://github.com/Jrcable1/RRExplorer">View source <span aria-hidden="true">↗</span></a></div>
+      <p class="small hero-credit">Developed by <a href="https://github.com/Jrcable1">Jrcable2</a> (James Cable) · Independent app for RR</p>
+    </div>
+    <div class="hero-visual">
+      <div class="app-frame hero-frame" aria-label="Illustrated RR Explorer side-by-side workspace with fictional files">
+        <div class="app-top"><div><strong>Explorer workspace</strong><small>OneDrive &amp; device storage</small></div><span class="rr-stripes" aria-hidden="true"></span></div>
+        <div class="demo-toolbar"><span class="mode-pill">▥ &nbsp; Side by side</span><span class="toolbar-symbols" aria-hidden="true">≡　↕　⚙</span></div>
+        <div class="workspace-grid">
+          <div class="storage-pane blue-pane">
+            <div class="pane-head"><img src="assets/onedrive.png" alt="" width="28" height="28"><div><strong>OneDrive</strong><small>Connected · Session</small></div></div>
+            <div class="pane-path">↑ &nbsp; OneDrive / Projects <span aria-hidden="true">⋮</span></div>
+            <div class="file-row"><i class="folder-icon"></i><div>Designs<small>Folder</small></div><span class="fake-check"></span></div>
+            <div class="file-row"><i class="folder-icon"></i><div>Release notes<small>Folder</small></div><span class="fake-check"></span></div>
+            <div class="file-row selected"><i class="file-icon"></i><div>demo-build.zip<small>3.40 GB</small></div><span class="fake-check checked">✓</span></div>
+            <div class="file-row"><i class="file-icon pdf"></i><div>user-guide.pdf<small>2.4 MB</small></div><span class="fake-check"></span></div>
+          </div>
+          <div class="storage-pane red-pane">
+            <div class="pane-head"><i class="device-icon"></i><div><strong>Device storage</strong><small>Internal storage</small></div></div>
+            <div class="pane-path">↑ &nbsp; Download <span aria-hidden="true">⋮</span></div>
+            <div class="file-row"><i class="folder-icon"></i><div>Demo projects<small>Folder</small></div><span class="fake-check"></span></div>
+            <div class="file-row"><i class="folder-icon"></i><div>Samples<small>Folder</small></div><span class="fake-check"></span></div>
+            <div class="file-row"><i class="file-icon"></i><div>readme.txt<small>12 KB</small></div><span class="fake-check"></span></div>
+            <div class="file-row"><i class="file-icon photo"></i><div>mountain.jpg<small>4.8 MB</small></div><span class="fake-check"></span></div>
+          </div>
+        </div>
+        <div class="app-selection"><small>1 selected · OneDrive → Device</small><div><span class="app-button solid">Copy</span><span class="app-button">Move</span></div></div>
+        <div class="transfer-mini"><span class="mini-dot"></span><div><b>Transfer Center</b><small>demo-archive.zip · Copy completed</small></div><span class="done-mark">✓</span></div>
+      </div>
+      <p class="mock-caption">Illustrative app workspace · Fictional files and transfer results</p>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="tour">
+  <div class="wrap">
+    <div class="section-heading"><div><h2>Take RR Explorer for a spin.</h2><p class="lead">Select a screen below to explore the app without installing it.</p></div><span class="demo-label"><span class="status-dot"></span> Interactive demo · No account access</span></div>
+    <div class="tour-shell">
+      <div class="tour-tabs" role="tablist" aria-label="App preview screens">
+        <button type="button" id="tab-home" role="tab" aria-controls="screen-home" aria-selected="true" data-screen="home">Dashboard</button>
+        <button type="button" id="tab-workspace" role="tab" aria-controls="screen-workspace" aria-selected="false" data-screen="workspace">Workspace</button>
+        <button type="button" id="tab-connections" role="tab" aria-controls="screen-connections" aria-selected="false" data-screen="connections">Connected storage</button>
+        <button type="button" id="tab-tools" role="tab" aria-controls="screen-tools" aria-selected="false" data-screen="tools">File tools</button>
+        <button type="button" id="tab-transfers" role="tab" aria-controls="screen-transfers" aria-selected="false" data-screen="transfers">Transfer Center</button>
+        <button type="button" id="tab-root" role="tab" aria-controls="screen-root" aria-selected="false" data-screen="root">Root &amp; recycle</button>
+        <button type="button" id="tab-style" role="tab" aria-controls="screen-style" aria-selected="false" data-screen="style">Appearance</button>
+        <button type="button" id="tab-motion" role="tab" aria-controls="screen-motion" aria-selected="false" data-screen="motion">Animation Studio</button>
+        <button type="button" id="tab-about" role="tab" aria-controls="screen-about" aria-selected="false" data-screen="about">About</button>
+      </div>
+      <noscript><p class="notice">Interactive controls require JavaScript. All supported features are listed below.</p></noscript>
+      <div class="tour-body">
+        <!-- The preview is intentionally isolated from real devices, accounts, files, or transfer APIs. -->
+        <section class="tour-screen" id="screen-home" role="tabpanel" aria-labelledby="tab-home">
+          <div class="preview-copy"><h3>Everything starts here.</h3><p>Your dashboard puts storage, favorite folders, categories and connected services within reach.</p><ul class="feature-points"><li>Device model, Android version and capacity</li><li>Quick Access categories and bookmarks</li><li>Colorful RR gradients, original mark and dark surfaces</li><li>Recent files and transfer activity</li></ul><button class="text-action" data-jump="connections">Preview connected storage →</button></div>
+          <div class="app-frame demo-phone">
+            <div class="app-top"><div><strong>RR Explorer</strong><small>Your files. Your workspace.</small></div><img src="rr-explorer-logo.png" alt="" width="44" height="44"></div>
+            <div class="dashboard-card red-card"><div class="dash-title"><i class="device-icon"></i><div><b>Demo Android device</b><small>Android 17</small></div></div><div class="dash-metric">74.2 GB <small>of 128 GB used</small></div><div class="progress-track"><span style="width:58%"></span></div><small>53.8 GB available</small></div>
+            <button class="dashboard-card blue-card dash-button" data-jump="connections"><span class="dash-glyph">☁</span><div><b>Connected storage</b><small>Cloud · network · USB</small></div><span class="chevron">›</span></button>
+            <div class="dashboard-duo"><button class="dashboard-card purple-card dash-button" data-jump="root"><span class="dash-glyph">⌁</span><div><b>Root explorer</b><small>Locked</small></div></button><button class="dashboard-card gold-card dash-button" data-jump="root"><span class="dash-glyph">▤</span><div><b>Recycle bin</b><small>2 items</small></div></button></div>
+            <div class="demo-subhead">Quick Access</div>
+            <div class="quick-grid"><div><span class="quick-icon amber">↓</span>Downloads</div><div><span class="quick-icon green">▧</span>Images</div><div><span class="quick-icon pink">♫</span>Audio</div><div><span class="quick-icon blue">▸</span>Videos</div><div><span class="quick-icon violet">▤</span>Documents</div><div><span class="quick-icon orange">▣</span>Archives</div></div>
+            <div class="app-bottom"><span class="on">⌂ Home</span><button data-jump="workspace">▰ Browse</button><button data-jump="style">⚙ Settings</button></div>
+          </div>
+        </section>
+
+        <section class="tour-screen" id="screen-workspace" role="tabpanel" aria-labelledby="tab-workspace" hidden>
+          <div class="preview-copy"><h3>Two places. One workspace.</h3><p>Choose a layout, select fictional files, and try a simulated copy, move or Properties action.</p><ul class="feature-points"><li>Automatic, tabbed, stacked or side-by-side layout</li><li>Independent folder navigation and adjustable split</li><li>Multi-select and long-press drag-and-drop in the Android app</li><li>Copy or move with explicit confirmation and supported-provider safeguards</li></ul><p class="small">This demo only updates sample rows in the browser. It never opens storage or starts a transfer.</p></div>
+          <div class="app-frame workspace-demo" id="workspace-demo">
+            <div class="app-top"><div><strong>Explorer workspace</strong><small>OneDrive &amp; device storage</small></div><span class="rr-stripes"></span></div>
+            <div class="demo-toolbar"><div class="layout-controls" aria-label="Preview layout"><button data-layout="side" aria-pressed="true">Side by side</button><button data-layout="stack" aria-pressed="false">Stacked</button><button data-layout="tabs" aria-pressed="false">Tabbed</button></div></div>
+            <div class="pane-switch" hidden><button data-pane="cloud" aria-pressed="true">OneDrive</button><button data-pane="device" aria-pressed="false">Device</button></div>
+            <div class="workspace-grid" id="demo-grid" data-layout="side" data-pane="cloud">
+              <div class="storage-pane blue-pane" data-storage="cloud"><div class="pane-head"><img src="assets/onedrive.png" alt="" width="28" height="28"><div><strong>OneDrive</strong><small>Connected · Session</small></div></div><div class="pane-path">↑ &nbsp; OneDrive / Demo</div>
+              <div class="file-row"><i class="folder-icon"></i><div>Reports<small>Sample folder</small></div></div>
+              <label class="file-row selectable"><i class="file-icon"></i><span>demo-build.zip<small>3.40 GB</small></span><input type="checkbox" data-file="demo-build.zip" data-size="3400000000" checked></label>
+              <label class="file-row selectable"><i class="file-icon pdf"></i><span>user-guide.pdf<small>2.4 MB</small></span><input type="checkbox" data-file="user-guide.pdf" data-size="2400000"></label>
+              <label class="file-row selectable"><i class="file-icon photo"></i><span>cover-photo.jpg<small>5.1 MB</small></span><input type="checkbox" data-file="cover-photo.jpg" data-size="5100000"></label>
+              </div>
+              <div class="storage-pane red-pane" data-storage="device"><div class="pane-head"><i class="device-icon"></i><div><strong>Device storage</strong><small>Internal storage</small></div></div><div class="pane-path">↑ &nbsp; Download</div><div class="file-row"><i class="folder-icon"></i><div>Samples<small>Folder</small></div></div><div class="file-row"><i class="file-icon"></i><div>readme.txt<small>12 KB</small></div></div><div id="demo-destination"></div></div>
+            </div>
+            <div class="app-selection"><small id="selection-summary">1 selected · OneDrive → Device</small><div><button class="app-button solid" data-operation="copy">Copy</button><button class="app-button" data-operation="move">Move</button><button class="app-button" data-operation="properties">Properties</button></div></div>
+            <div id="demo-operation" class="operation-message" aria-live="polite">Select files to preview an action.</div>
+            <div id="demo-properties" class="property-box" hidden><b>Selection properties</b><div id="property-content"></div><button class="text-action" data-close-properties>Close</button></div>
+            <div id="demo-confirm" class="property-box" hidden><b id="confirm-heading"></b><p>Simulate this transfer to Device storage / Download?</p><div class="inline-buttons"><button class="app-button solid" data-confirm>Confirm demo</button><button class="app-button" data-cancel>Cancel</button></div></div>
+            <button class="text-action reset-demo" data-reset>Reset demo files</button>
+          </div>
+        </section>
+
+        <section class="tour-screen" id="screen-connections" role="tabpanel" aria-labelledby="tab-connections" hidden>
+          <div class="preview-copy"><h3>Connect your own storage.</h3><p>Use your chosen providers and local network, not a developer-operated file relay. Keep browsing sessions separate, and connect or disconnect when needed.</p><ul class="feature-points"><li>Google Drive account manager with multiple accounts</li><li>OneDrive, Dropbox and MEGA workspaces</li><li>SFTP saved verified-host profiles; SMB2/3 and FTP/FTPS manual profiles</li><li>USB and local Android document-provider browsing and import</li><li>Standby, session and supported reconnect preferences</li></ul><p class="small">Google Drive verification is under review. SMB and FTPS are implemented beta features awaiting live-device validation.</p></div>
+          <div class="app-frame demo-phone">
+            <div class="app-top"><div><strong>Connected storage</strong><small>Cloud &amp; network connections</small></div><span class="rr-stripes"></span></div>
+            <div class="connection-row green-card"><img src="assets/google-drive.png" alt="" width="36" height="36"><div><b>Google Drive</b><small>alex@example.com · Standby</small><small>sam@example.com · Standby</small></div><span class="chevron">›</span></div>
+            <div class="connection-row blue-card"><img src="assets/onedrive.png" alt="" width="36" height="36"><div><b>OneDrive</b><small>demo@example.com · Connected</small></div><span class="chevron">›</span></div>
+            <div class="connection-row indigo-card"><img src="assets/dropbox.png" alt="" width="36" height="36"><div><b>Dropbox</b><small>workspace@example.com · Standby</small></div><span class="chevron">›</span></div>
+            <div class="connection-row red-card"><span class="provider-letter">M</span><div><b>MEGA</b><small>demo@example.com · Standby</small></div><span class="chevron">›</span></div>
+            <div class="connection-row purple-card"><span class="connection-glyph">⌘</span><div><b>SFTP</b><small>demo-files.example.com · Port 22</small></div><span class="chevron">›</span></div>
+            <div class="connection-row teal-card"><span class="connection-glyph">▦</span><div><b>SMB / LAN</b><small>192.0.2.42 · Demo share</small></div><span class="chevron">›</span></div>
+            <div class="connection-row gold-card"><span class="connection-glyph">◎</span><div><b>FTP / FTPS</b><small>demo-transfer.example.com</small></div><span class="chevron">›</span></div>
+            <div class="connection-row neutral-card"><span class="connection-glyph">▥</span><div><b>USB / External storage</b><small>Android document picker</small></div><span class="chevron">›</span></div>
+          </div>
+        </section>
+
+        <section class="tour-screen" id="screen-tools" role="tabpanel" aria-labelledby="tab-tools" hidden>
+          <div class="preview-copy"><h3>More than copy and paste.</h3><p>Work with everyday files directly from their selection menu. Properties in Beta 15 add full filenames, precise sizes and available metadata to connected workspaces.</p><ul class="feature-points"><li>Create, rename, multi-select, batch rename, copy and move</li><li>Local ZIP compression, archive browsing and safe extraction</li><li>Properties, MD5, SHA-1 and SHA-256 local checksum tools</li><li>Built-in image, PDF, audio, video and text viewing/editing</li><li>APK information and Android installer handoff</li></ul><p class="small">Provider timestamps and hashes appear when available; inspecting properties does not download a remote file. Actions vary by provider and permissions.</p></div>
+          <div class="app-frame demo-phone">
+            <div class="app-top"><div><strong>Properties</strong><small>Device storage · Download</small></div><span class="rr-stripes"></span></div>
+            <div class="property-box example-property"><div class="property-title"><i class="file-icon large"></i><div><b>demo-build.zip</b><small>ZIP archive</small></div></div><dl><dt>Size</dt><dd>3,400,000,000 bytes (3.40 GB)</dd><dt>Location</dt><dd>Internal storage / Download</dd><dt>Modified</dt><dd>December 28, 2026 · 9:30 PM</dd><dt>Access</dt><dd>Read / Write</dd></dl></div>
+            <div class="demo-subhead">Local file actions</div>
+            <div class="tool-grid"><div>▰ &nbsp; New file</div><div>▰ &nbsp; New folder</div><div>✎ &nbsp; Rename</div><div>≡ &nbsp; Batch rename</div><div>▣ &nbsp; Compress ZIP</div><div>⇩ &nbsp; Extract ZIP</div><div>ⓘ &nbsp; Properties</div><div># &nbsp; Checksums</div><div>↗ &nbsp; Open with</div><div>↗ &nbsp; Share</div></div>
+            <div class="preview-note">Example properties · No real file metadata</div>
+          </div>
+        </section>
+
+        <section class="tour-screen" id="screen-transfers" role="tabpanel" aria-labelledby="tab-transfers" hidden>
+          <div class="preview-copy"><h3>Know where every transfer stands.</h3><p>Monitor active work, queued device jobs, and recent outcomes from Transfer Center. Supported foreground transfers can continue when you leave the workspace.</p><ul class="feature-points"><li>Progress, transferred bytes, speed and estimated time when available</li><li>Cancel active jobs; explicitly queue supported local copies and moves</li><li>Verified large-file uploads with in-session recovery for supported cloud providers</li><li>Completed and failed results remain visible for the current process</li></ul><p class="small">Illustration only; speeds and results are fictional, not benchmark claims. No automatic restart after force-stop or reboot.</p></div>
+          <div class="app-frame demo-phone">
+            <div class="app-top"><div><strong>Transfer Center</strong><small>Device storage &amp; cloud transfers</small></div><span class="rr-stripes"></span></div>
+            <div class="transfer-tabs"><span class="active">Active (1)</span><span>Queued (2)</span><span>History (1)</span></div>
+            <div class="dashboard-card blue-card"><b>OneDrive · Upload</b><p class="transfer-file">demo-build.zip</p><div class="progress-track"><span style="width:64%;background:#79bfff"></span></div><div class="transfer-metrics"><b>64%</b><small>2.18 of 3.40 GB</small></div><small>7.4 MB/s · Est. 2m 45s</small></div>
+            <div class="demo-subhead">Queued</div>
+            <div class="file-row"><i class="file-icon photo"></i><div>cover-photo.jpg<small>Copy · Device → Archive</small></div><span class="mini-tag">Queued</span></div>
+            <div class="file-row"><i class="file-icon pdf"></i><div>user-guide.pdf<small>Copy · Device → Backup</small></div><span class="mini-tag">Queued</span></div>
+            <div class="demo-subhead">Recent results</div>
+            <div class="dashboard-card green-card"><b>Dropbox · Copy 1 item</b><small class="success-text">✓ Completed</small><small>sample-notes.txt</small></div>
+          </div>
+        </section>
+
+        <section class="tour-screen" id="screen-root" role="tabpanel" aria-labelledby="tab-root" hidden>
+          <div class="preview-copy"><h3>Advanced control, deliberate safeguards.</h3><p>Optional root browsing is separate from ordinary storage and requires a compatible superuser provider. The local recycle bin uses bounded app-private recovery copies.</p><ul class="feature-points"><li>Root listing and permissions, UID/GID and supported text inspection</li><li>Explicit session-only root write unlock; supported create, edit, rename, copy, move, delete and permission changes</li><li>Root operations are not recoverable through the recycle bin</li><li>Recover ordinary files and folders to their original path without overwriting</li></ul><p class="small">No automatic root, system remounting, SELinux changes, or silent APK installation. The recovery bin is limited to 512 MiB; unsupported or oversized items are refused.</p></div>
+          <div class="app-frame demo-phone">
+            <div class="app-top purple-card"><div><strong>Root explorer</strong><small>Authorized session · Read-only</small></div><span class="rr-stripes"></span></div>
+            <div class="dashboard-card purple-card"><b>Root writes locked</b><small>Explicit approval required before any writes.</small></div>
+            <div class="file-row"><i class="folder-icon violet"></i><div>demo-directory<small>drwxr-xr-x · UID 0 / GID 0</small></div></div>
+            <div class="file-row"><i class="file-icon"></i><div>sample-config.txt<small>-rw-r--r-- · 0644</small></div></div>
+            <div class="app-top gold-card" style="margin-top:16px"><div><strong>Recycle bin</strong><small>2 recovery copies · 14.8 MB</small></div><span class="rr-stripes"></span></div>
+            <div class="dashboard-card gold-card"><div class="file-row"><i class="file-icon pdf"></i><div>old-plan.pdf<small>From / Download / Samples</small></div></div><span class="app-button">Restore</span></div>
+            <div class="dashboard-card gold-card"><div class="file-row"><i class="folder-icon"></i><div>Old drafts<small>From / Documents</small></div></div><span class="app-button">Restore</span></div>
+            <div class="preview-note">Fictional paths · No privileged access in this preview</div>
+          </div>
+        </section>
+
+        <section class="tour-screen" id="screen-style" role="tabpanel" aria-labelledby="tab-style" hidden>
+          <div class="preview-copy"><h3>Make the workspace yours.</h3><p>Choose RR Explorer colors, follow the RR Remixer system accent, and tailor file presentation to your preferences.</p><ul class="feature-points"><li>Resurrected AMOLED/Dark, Sapphire, Emerald and Violet themes</li><li>System-accent following on compatible Android/RR builds</li><li>Folder and file icon style, color and size; list/grid density, row corners and text size</li><li>Optional in-memory thumbnails and folder details; grouping, sorting, hidden files and compact rows</li><li>Four launcher icons: RR Signature, Outline, Vault and Bold</li></ul><p class="small">Pick a palette to recolor the sample file list. Personal image backgrounds and imported icon packs are future ideas, not included in Beta 15.</p></div>
+          <div class="app-frame demo-phone appearance-frame" id="appearance-preview">
+            <div class="app-top"><div><strong>Appearance</strong><small>Preview your style</small></div><span class="rr-stripes"></span></div>
+            <div class="demo-subhead">Theme</div><div class="palette-buttons" aria-label="Preview theme"><button data-theme="rr" aria-pressed="true"><i style="background:#ff554d"></i>RR AMOLED</button><button data-theme="dark" aria-pressed="false"><i style="background:#ff554d"></i>RR Dark</button><button data-theme="sapphire" aria-pressed="false"><i style="background:#78abff"></i>Sapphire</button><button data-theme="emerald" aria-pressed="false"><i style="background:#60dec1"></i>Emerald</button><button data-theme="violet" aria-pressed="false"><i style="background:#bb9aff"></i>Violet</button></div>
+            <div class="demo-subhead">File list preview</div><div class="theme-preview"><div class="file-row"><i class="folder-icon"></i><div>Demo files<small>Folder</small></div><span class="fake-check"></span></div><div class="file-row selected"><i class="file-icon"></i><div>sample.txt<small>16 KB</small></div><span class="fake-check checked">✓</span></div></div>
+            <div class="demo-subhead">Launcher icon choices</div>
+            <div class="launcher-options"><div><img src="rr-explorer-logo.png" width="39" height="39" alt="">Signature</div><div><img src="assets/launcher-outline.png" alt="" width="39" height="39">Outline</div><div><img src="assets/launcher-vault.png" alt="" width="39" height="39">Vault</div><div><img src="assets/launcher-bold.png" alt="" width="39" height="39">Bold</div></div>
+            <div class="preview-note">Launcher icons from the RR Explorer source · Circular preview mask</div>
+          </div>
+        </section>
+
+        <section class="tour-screen" id="screen-motion" role="tabpanel" aria-labelledby="tab-motion" hidden>
+          <div class="preview-copy"><h3>Motion that feels like RR.</h3><p>Animation Studio changes animations inside RR Explorer, not the system ROM or other apps.</p><ul class="feature-points"><li>Page, folder and supported viewer transitions</li><li>Multiple styles including Fluid, Drift and Flip</li><li>Live replay, speed and effect-intensity controls</li><li>Independent tab/selection feedback · Master Off</li></ul><p class="small">Try illustrative browser animations below. Root and permission prompts stay immediate in the app.</p></div>
+          <div class="app-frame demo-phone">
+            <div class="app-top"><div><strong>Animation Studio</strong><small>App transitions &amp; feedback</small></div><span class="rr-stripes"></span></div>
+            <div class="demo-subhead">Transition style</div><div class="motion-options"><button data-motion="fluid" aria-pressed="true">Fluid</button><button data-motion="drift" aria-pressed="false">Drift</button><button data-motion="flip" aria-pressed="false">Flip</button><button data-motion="off" aria-pressed="false">Off</button></div>
+            <div class="motion-stage"><div id="motion-card" class="motion-card"><i class="folder-icon large"></i><b>Demo folder</b><small>Animation preview</small></div></div>
+            <label class="slider-label">Playback speed <output id="motion-speed-output">1×</output><input id="motion-speed" type="range" min="0.25" max="2" step="0.25" value="1"></label><button class="app-button solid replay" data-replay>Replay preview</button><div class="preview-note">Browser illustration of app-local motion</div>
+          </div>
+        </section>
+
+        <section class="tour-screen" id="screen-about" role="tabpanel" aria-labelledby="tab-about" hidden>
+          <div class="preview-copy"><h3>Built for the RR community.</h3><p>RR Explorer is independently maintained by Jrcable2, James Cable. The About page keeps project information and support links easy to find.</p><ul class="feature-points"><li>Installed version shown automatically in the app</li><li>Developer GitHub profile and RR Explorer repository</li><li>Resurrected Remix ROM project link</li><li>Website, privacy policy and terms</li></ul><a class="secondary" href="https://github.com/Jrcable1/RRExplorer">See project repository ↗</a></div>
+          <div class="app-frame demo-phone">
+            <div class="app-top"><div><strong>About RR Explorer</strong><small>Version 1.4.8 Beta 15</small></div><span class="rr-stripes"></span></div>
+            <div class="dashboard-card red-card about-logo"><img src="rr-explorer-logo.png" width="68" height="68" alt=""><div><b>RR Explorer</b><small>1.4.8 Beta 15</small><small>Android file manager</small></div></div>
+            <div class="dashboard-card red-card"><small>Developer</small><div class="dev-name">Jrcable2</div><b>James Cable</b><small>RR Explorer Developer</small></div>
+            <a class="about-link" href="https://github.com/Jrcable1"><b>Developer on GitHub</b><span>↗</span></a><a class="about-link" href="https://github.com/Jrcable1/RRExplorer"><b>RR Explorer source</b><span>↗</span></a><a class="about-link" href="https://github.com/ResurrectedRemixOS"><b>Resurrected Remix</b><span>↗</span></a><a class="about-link" href="index.html"><b>Project website</b><span>↗</span></a><a class="about-link" href="privacy.html"><b>Privacy policy</b><span>↗</span></a><a class="about-link" href="terms.html"><b>Terms of service</b><span>↗</span></a>
+          </div>
+        </section>
+      </div>
+      <div class="tour-footer"><span>Illustrative preview based on RR Explorer Beta 15.</span><span>No real accounts, credentials, files, or server connections.</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="section alt-section" id="storage">
+<div class="wrap"><h2>Storage, connected.</h2><p class="lead">Access existing files on your own devices, accounts and servers. Operations depend on the provider, account grant and supported file type.</p>
+<div class="provider-grid">
+  <article class="provider-card" style="--provider:#6fca88"><img src="assets/google-drive.png" alt="" width="38" height="38"><h3>Google Drive</h3><p>Multiple accounts, browsing, create, rename, upload/download, copy, move and trash. Transfers between authorized Google accounts use on-device staging.</p><span class="provider-status">OAuth verification under review</span></article>
+  <article class="provider-card" style="--provider:#67b7ff"><img src="assets/onedrive.png" alt="" width="38" height="38"><h3>OneDrive</h3><p>Microsoft account authorization, folder and file management, verified single-file moves and large-file transfers with progress and integrity checks.</p><span class="provider-status">Large upload tested · Beta</span></article>
+  <article class="provider-card" style="--provider:#6190ff"><img src="assets/dropbox.png" alt="" width="38" height="38"><h3>Dropbox</h3><p>Connect and browse, create/rename, upload/download, copy, supported moves and trash; integrity checks using Dropbox content hashes.</p><span class="provider-status">Implemented · Beta</span></article>
+  <article class="provider-card" style="--provider:#ff666b"><span class="provider-letter card-glyph">M</span><h3>MEGA</h3><p>Browse and manage supported files and folders, create, rename, multi-select, transfer, move to rubbish bin and drag-and-drop.</p><span class="provider-status">Device-tested · Beta</span></article>
+  <article class="provider-card" style="--provider:#c1a2ff"><span class="card-glyph">⌘</span><h3>SFTP</h3><p>Saved SSH profiles, verified server identity, session-password authentication, file and folder transfers, remote actions and explicit permanent deletion.</p><span class="provider-status">Implemented · Beta</span></article>
+  <article class="provider-card" style="--provider:#62d6bc"><span class="card-glyph">▦</span><h3>SMB / LAN</h3><p>Connect manually to SMB2/3 shares with supported session credentials. Browse and transfer files, create, rename and manage remote entries.</p><span class="provider-status">Live-device validation pending</span></article>
+  <article class="provider-card" style="--provider:#efc467"><span class="card-glyph">◎</span><h3>FTP / FTPS</h3><p>Manual FTP and explicit/implicit FTPS profiles. Plain FTP is local-only with explicit approval; FTPS requires trusted certificates.</p><span class="provider-status">FTP tested · FTPS validation pending</span></article>
+  <article class="provider-card" style="--provider:#c6c5d1"><span class="card-glyph">▥</span><h3>USB &amp; document providers</h3><p>Android's own local folder picker for browsing, opening and importing supported regular files. External provider writes are not included.</p><span class="provider-status">Beta · Hardware compatibility varies</span></article>
+</div></div>
+</section>
+
+<section class="section" id="features">
+<div class="wrap"><h2>Everyday tools. Advanced options.</h2><p class="lead">Features available in the current beta, with app-local settings and explicit user control.</p>
+<div class="feature-catalog">
+  <article><span class="catalog-icon">▥</span><h3>Browse &amp; organize</h3><p>Internal storage, bookmarks, recent files, Quick Access categories, folder breadcrumbs, up to eight tabs, swipe navigation, list/grid views, hidden-file controls, grouped dates, sorting and bounded recursive search.</p></article>
+  <article><span class="catalog-icon">↔</span><h3>File &amp; folder actions</h3><p>Create folders, blank files, Markdown and empty SQLite databases; rename, batch rename, select all, copy, move, recycle, explicitly replace supported local files, hide/unhide, copy path, open with and share.</p></article>
+  <article><span class="catalog-icon">ⓘ</span><h3>Details &amp; integrity</h3><p>File/folder Properties, known-size multi-file totals, timestamps and provider hashes when available. On-demand local MD5, SHA-1 and SHA-256 with expected checksum comparison.</p></article>
+  <article><span class="catalog-icon">▣</span><h3>Archive manager</h3><p>Browse ZIP/ZIP64 metadata without extracting, compress ordinary local files/folders and extract safely into a new directory. Bounded limits and no automatic archive execution.</p></article>
+  <article><span class="catalog-icon">▧</span><h3>Media &amp; document viewers</h3><p>Local image gallery with zoom, rotation and in-memory thumbnails; PDF pages, zoom and PDF thumbnails; audio/video playback with seek and external app fallback.</p></article>
+  <article><span class="catalog-icon">✎</span><h3>Text editor &amp; APK tools</h3><p>Bounded UTF-8 text creation/editing with find/replace and supported syntax highlighting. Inspect local APK package/version and icons; pass installation to Android's system installer after confirmation.</p></article>
+  <article><span class="catalog-icon">⇄</span><h3>Transfer Center</h3><p>Adaptive multi-pane transfers, drag-and-drop confirmation, selected-file actions, progress notifications where supported, speed/ETA, local queue, cancellation and process-local history. No automatic restart after process loss.</p></article>
+  <article><span class="catalog-icon">▤</span><h3>Recycle &amp; recover</h3><p>Local ordinary files and folders can be moved to bounded app-private recovery storage and restored without replacing an existing file. Supported cloud trash features follow provider rules.</p></article>
+  <article><span class="catalog-icon">⌁</span><h3>Optional root explorer</h3><p>Separate root authorization, read-only first, protected path inspection, numeric permissions and ownership. Explicit per-session write approval for supported actions; no system remounting or automatic privileged operations.</p></article>
+  <article><span class="catalog-icon">◉</span><h3>RR appearance</h3><p>AMOLED/charcoal palettes, RR Remixer accent following, colored category cards, adjustable icon styles/sizes, folder color, text size, grid density and rounded rows. Four selectable launcher icons.</p></article>
+  <article><span class="catalog-icon">◈</span><h3>Animation Studio</h3><p>App-local page, folder and supported viewer transitions; preview, speed, intensity, tab and selection feedback, individual targets and master Off. Does not modify system-level animations.</p></article>
+  <article><span class="catalog-icon">☷</span><h3>Sessions &amp; privacy</h3><p>Provider-managed authorization, user-initiated transfers, saved profile controls, standby/session and disconnect preferences. No developer-operated cloud file relay or advertising analytics.</p></article>
+</div>
+</div>
+</section>
+
+<section class="section alt-section" id="release"><div class="wrap release-grid">
+<div><h2>1.4.8 Beta 15</h2><p class="lead">The current signed development beta builds on the improved OneDrive transfer implementation and adds Properties and a dedicated About section.</p><ul class="feature-points"><li>Connected-workspace file and folder Properties</li><li>Known-size multi-selection summaries</li><li>Provider-reported metadata where available</li><li>Developer and project information in Settings → About</li></ul><a class="secondary" href="https://github.com/Jrcable1/RRExplorer">Source, development history &amp; issues ↗</a></div>
+<div class="callout"><h3>Before installing</h3><p>RR Explorer is a standalone beta for compatible Resurrected Remix builds, not a ROM or system update. Beta 15 passed automated build, test, lint and signing checks; new features are still undergoing real-device testing.</p><p>Google Drive authorization remains subject to Google's review and applicable account permissions. Use approved maintainer-provided test builds; this site does not host public APK downloads. Back up important files and use disposable samples when testing.</p></div>
+</div></section>
+
+<section class="section" id="privacy"><div class="wrap privacy-grid"><div><h2>Privacy by design.</h2><p class="lead">Manage your own files on your own device. The website is an informational showcase: its fictional example buttons never request permissions, send credentials, upload, or access cloud storage.</p></div><div class="privacy-links"><a href="privacy.html"><strong>Privacy policy</strong><span>How RR Explorer handles data →</span></a><a href="terms.html"><strong>Terms of use</strong><span>App usage and beta limitations →</span></a><a href="https://github.com/Jrcable1/RRExplorer/issues"><strong>Support &amp; feedback</strong><span>Report an issue on GitHub ↗</span></a></div></div></section>
+</main>
+<footer class="footer"><div class="wrap footer-inner"><a class="brand" href="index.html"><img src="rr-explorer-logo.png" alt="" width="36" height="36">RR Explorer</a><span class="small">Jrcable2 · RR Explorer Developer</span><div class="footer-links"><a href="https://github.com/ResurrectedRemixOS">Resurrected Remix</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="https://github.com/Jrcable1/RRExplorer">GitHub</a></div></div></footer>
+</body>
+</html>
